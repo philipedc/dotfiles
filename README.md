@@ -1,11 +1,7 @@
 # Minimal Dotfiles
 
-A lightweight and cohesive Linux setup without the bloat. This repository contains shell configurations, essential aliases, and automated installation scripts for a productive development environment. The structure was inspired by Omakub
+A lightweight, POSIX-compliant .bashrc and sane global agent skills.
 
-## Installation
+## Philosophy
 
-`curl -fsSL https://raw.githubusercontent.com/philipedc/dotfiles/main/setup.sh | sudo bash`
-
-## Customization
-
-Edit configuration files in the `~/.local/share/dotfiles` directory
+I wanted something that would be helpful when bootstrapping a fresh environment, but I fell to the trap of following trends and ended up with something that after several fresh starts I didn't use. That's why I decided to cut it to the bone, no install script, no programs added, just terminal ergonomics and a skills files (we're almost in 2027, sorry).
